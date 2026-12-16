@@ -6,7 +6,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 /* nav */
 #menu-toggle{display:none}
 nav.top{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;background:linear-gradient(#021419cc,#02141900)}
-nav.top .brand{color:#fff;font-weight:700;font-size:1.35rem;letter-spacing:.01em}
+nav.top .brand{color:#fff;font-weight:700;font-size:1.1rem;letter-spacing:.01em}
 nav.top ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
 nav.top ul a{color:#e5f6f7;font-size:.92rem;font-weight:500}
 nav.top ul a:hover{color:#fff;text-decoration:none;border-bottom:2px solid var(--accent)}
@@ -16,9 +16,8 @@ nav.top ul a:hover{color:#fff;text-decoration:none;border-bottom:2px solid var(-
 /* hero */
 .hero{min-height:78vh;display:flex;align-items:center;background:#021419 url(hero.svg) center/cover no-repeat}
 .hero-text{padding:6rem 2rem 4rem;max-width:62rem;margin:0 0 0 max(2rem,6vw)}
-.hero h1{color:#fff;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.1;margin:0 0 1.4rem;font-weight:700}
-.hero .sub{color:#fff;font-size:clamp(1.2rem,2.4vw,1.7rem);font-weight:600;line-height:1.35;margin:0 0 1.2rem}
-.hero .tag{color:#8fe0e4;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;margin:0}
+.hero h1{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 .8rem;font-weight:700}
+.hero .tag{color:#8fe0e4;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin:0}
 /* body */
 .wrap{max-width:50rem;margin:0 auto;padding:0 1.4rem}
 section{padding:2.6rem 0 .6rem;scroll-margin-top:3.5rem}
