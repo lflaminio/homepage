@@ -6,7 +6,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#111;font-family:var(--text-font);font-size:16px;line-height:1.5}
 a{color:#1a0dcc}a:visited{color:#551a8b}
-nav{font-family:Helvetica,Arial,sans-serif;display:flex;flex-wrap:wrap;background:#333;position:sticky;top:0;z-index:5}
+nav{font-family:var(--head-font);font-size:1.05rem;display:flex;flex-wrap:wrap;background:#333;position:sticky;top:0;z-index:5}
 nav a,nav a:visited{color:#eee;text-decoration:none;padding:.8rem 1.1rem}
 nav a:hover{background:#555}
 nav a.on{background:#2f6df6;color:#fff}
