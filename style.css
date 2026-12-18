@@ -1,13 +1,19 @@
+@font-face{font-family:"Libre Bodoni";src:url(fonts/LibreBodoni-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Bodoni";src:url(fonts/LibreBodoni-Bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Bodoni";src:url(fonts/LibreBodoni-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Libre Bodoni";src:url(fonts/LibreBodoni-BoldItalic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap}
+:root{--text-font:Helvetica,Arial,sans-serif;--head-font:"Libre Bodoni","Bodoni 72",Didot,"Bodoni MT",Georgia,serif}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#111;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5}
+body{margin:0;background:#fff;color:#111;font-family:var(--text-font);font-size:16px;line-height:1.5}
 a{color:#1a0dcc}a:visited{color:#551a8b}
-nav{display:flex;flex-wrap:wrap;background:#333;position:sticky;top:0;z-index:5}
+nav{font-family:Helvetica,Arial,sans-serif;display:flex;flex-wrap:wrap;background:#333;position:sticky;top:0;z-index:5}
 nav a,nav a:visited{color:#eee;text-decoration:none;padding:.8rem 1.1rem}
 nav a:hover{background:#555}
 nav a.on{background:#2f6df6;color:#fff}
 header{height:clamp(220px,32vw,420px);display:flex;align-items:center;background:#021419 url(hero.svg) center/cover no-repeat}
 header h1{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 0 max(2rem,6vw);padding:2rem 0;font-weight:700}
 main{max-width:62rem;padding:0 1.2rem 3rem}
+h2,h3,header h1{font-family:var(--head-font)}
 h2{font-size:1.45rem;margin:1.6rem 0 .8rem}
 h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
 hr{border:0;border-top:1px solid #ccc;margin:1.5rem 0 0}
