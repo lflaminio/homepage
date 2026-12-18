@@ -5,7 +5,7 @@ nav{display:flex;flex-wrap:wrap;background:#333;position:sticky;top:0;z-index:5}
 nav a,nav a:visited{color:#eee;text-decoration:none;padding:.8rem 1.1rem}
 nav a:hover{background:#555}
 nav a.on{background:#2f6df6;color:#fff}
-header{min-height:68vh;display:flex;align-items:center;background:#021419 url(hero.svg) center/cover no-repeat}
+header{height:clamp(220px,32vw,420px);display:flex;align-items:center;background:#021419 url(hero.svg) center/cover no-repeat}
 header h1{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 0 max(2rem,6vw);padding:2rem 0;font-weight:700}
 main{max-width:62rem;padding:0 1.2rem 3rem}
 h2{font-size:1.45rem;margin:1.6rem 0 .8rem}
@@ -15,4 +15,4 @@ ul.pubs li{margin:0 0 .8rem}
 .t{font-weight:bold}.a{color:#444}
 dl.cv{display:grid;grid-template-columns:8rem 1fr;gap:.4rem 1rem;margin:0}
 dl.cv dt{font-weight:bold}dl.cv dd{margin:0}
-@media(max-width:600px){header{min-height:48vh}header h1{margin-left:1.2rem}dl.cv{grid-template-columns:1fr}nav{position:static}nav a{padding:.55rem .7rem}}
+@media(max-width:600px){header{height:230px}header h1{margin-left:1.2rem}dl.cv{grid-template-columns:1fr}nav{position:static}nav a{padding:.55rem .7rem}}
